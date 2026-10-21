@@ -21,7 +21,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -34,6 +33,6 @@ next-env.d.ts
 .DS_Store
 *.pem
 .idea/
-.vscode/
 
 wilson-cpanel.zip
+config.bat
